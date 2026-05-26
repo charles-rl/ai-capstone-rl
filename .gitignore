@@ -1,3 +1,8 @@
 .venv/
+.pvenv/
 cleanrl/datasets/
 cleanrl/models/
+runs/
+wandb/
+models/
+src/__pycache__/
