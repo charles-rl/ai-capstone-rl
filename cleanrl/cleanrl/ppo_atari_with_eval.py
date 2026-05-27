@@ -21,7 +21,7 @@ from cleanrl_utils.atari_wrappers import (  # isort:skip
     NoopResetEnv,
 )
 
-FRAMESTACK = 8  # easier this way than using argparse
+FRAMESTACK = 4  # easier this way than using argparse
 
 @dataclass
 class Args:
